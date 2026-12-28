@@ -32,6 +32,12 @@ Fai il video solo se Gio l'ha chiesto. Non metterlo in lista e non pubblicarlo s
   Il controllo (`controllo.mjs`) scrive `<nome> DENTRO ...` quando petto, pancia o testa di un personaggio finiscono
   dentro un oggetto solido (metodo `collisioni()` in `src/mare/story.ts`, copialo): deve uscire ZERO collisioni.
   Una persona seduta ha SEMPRE la sedia/panca sotto.
+- **COLORI VIVI, SEMPRE** (Gio 28/12 01:19: "i video sono troppo cupi, falli più colorati: cielo, sfondo, tutto"):
+  usa `src/colori.ts` di blox-serie in ogni video nuovo (esempio `src/anna/Anna.tsx`): `ravviva(d.w.root)` dopo aver
+  costruito il mondo (i grigi diventano pastelli caldi, i colori più pieni), `vivace(dir.w, scene.fog, loc)` dopo
+  `dir.update` (cielo blu pieno, notte blu-viola luminosa mai nera, tramonto acceso, luci più forti) e
+  `<ThreeCanvas style={{ filter: GRADE }}>`. Nei mondi nuovi niente pavimenti e muri grigi o marroni spenti:
+  pastelli vivi, insegne, tende e strisce colorate. Prova prima/dopo: project-files blox-prove/colori-prima-dopo.jpg.
 - **Grafica = QUELLA DEL PRIMO VIDEO (Pallone01)**, Gio 21/12: "ritorna alla grafica del palloncino". Materiali toon del
   Palloncino, `gl.toneMapping = NeutralToneMapping`, NIENTE `<Resa>`, niente sfocature/zoom sui tagli, niente vignetta.
   La resa nuova (Risata01/Starnuto v1) faceva scene confuse e piene di bug: non usarla. Si migliora AGGIUNGENDO mondo e
