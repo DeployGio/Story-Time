@@ -38,6 +38,18 @@ Fai il video solo se Gio l'ha chiesto. Non metterlo in lista e non pubblicarlo s
   `dir.update` (cielo blu pieno, notte blu-viola luminosa mai nera, tramonto acceso, luci più forti) e
   `<ThreeCanvas style={{ filter: GRADE }}>`. Nei mondi nuovi niente pavimenti e muri grigi o marroni spenti:
   pastelli vivi, insegne, tende e strisce colorate. Prova prima/dopo: project-files blox-prove/colori-prima-dopo.jpg.
+- **EFFETTI DA FILM IN TUTTI I VIDEO** (Gio 28/12 02:16, card "Sì, tutti e 10"): metti `<Film root={dir.w.root} sea={[mare]} sunDir={[x,y,z]} />`
+  (blox-serie `src/film.tsx`) dentro il ThreeCanvas dopo la regia, insieme a `ravviva`/`vivace` di `colori.ts` ma SENZA il
+  filtro `GRADE` (lo fa già Film). Esempio: `src/anna/Anna.tsx` con prop `film`. I 10 effetti: colori vivi, cielo vero col
+  sole e le nuvole, ombre morbide, ombre di contatto, riflessi sul mare, raggi di luce, particelle, bagliore, scia, colori da
+  film. Metti il sole (`sunDir`) in un punto del cielo che si vede nelle inquadrature larghe. Il render dura circa il doppio:
+  controlla stills e fotogrammi neri come sempre. Prova del Reel: blox-prove/prova-da-gioco-a-film.mp4.
+- **IL COPIONE DICE COSA COSTRUIRE** (Gio 28/12 02:17: "i copioni sono la cosa più importante; a volte sei limitato da cosa
+  costruisci; il copione deve dire a Claude cosa costruire nel mondo"): scrivi PRIMA la storia più bella possibile, senza
+  limitarti a quello che c'è già nel motore; poi accanto a ogni frase la scheda di costruzione: luogo, oggetti e modelli da
+  fare apposta, personaggi e costumi, cosa si muove, effetti. Si costruisce tutto quello che la scheda chiede (mai tagliare
+  la storia perché un oggetto non esiste). Più avanti (non ancora, lo dirà Gio): usare modelli 3D già pronti che stanno
+  bene con la nostra grafica a blocchi.
 - **Grafica = QUELLA DEL PRIMO VIDEO (Pallone01)**, Gio 21/12: "ritorna alla grafica del palloncino". Materiali toon del
   Palloncino, `gl.toneMapping = NeutralToneMapping`, NIENTE `<Resa>`, niente sfocature/zoom sui tagli, niente vignetta.
   La resa nuova (Risata01/Starnuto v1) faceva scene confuse e piene di bug: non usarla. Si migliora AGGIUNGENDO mondo e
