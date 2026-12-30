@@ -1,6 +1,6 @@
 # Story-Time (ex clipping)
 
-Da Gio 20/12 questo repo è il **canale Story time**: pubblica e contiene la skill per fare i video del canale.
+Da Gio 20/12 questo repo è il **canale Story time**: qui si pubblica soltanto. Le regole per fare i video stanno in Motore-3D (vedi la skill).
 I video roblox 3D "In questa città..." li renderizza `DeployGio/Motore-3D` (ex blox-serie) sul PC di Gio; questo repo li prende e li
 pubblica su YouTube e TikTok (Buffer).
 
