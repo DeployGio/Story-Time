@@ -13,3 +13,5 @@ video:
 
 # TikTok via Buffer (Gio 20/12): nome del canale TikTok come appare su Buffer. Vuoto = TikTok spento.
 tiktok_buffer_canale: "blocsstory.tv62"   # id Buffer 6b284ac201be4a856c8f04f7
+# Etichetta "generato con IA" su TikTok (Gio 30/12): obbligatoria se voce o immagini fatte con l'IA sembrano vere (le nostre voci si').
+tiktok_etichetta_ia: true
