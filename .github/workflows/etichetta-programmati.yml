@@ -16,4 +16,4 @@ jobs:
       - run: pip install -q -r requirements.txt
       - env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
-        run: python -m clipping.etichetta_programmati
+        run: python -m clipping.etichetta_programmati --metti
