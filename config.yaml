@@ -1,6 +1,4 @@
-# CLIPPING = canale Story time (Gio 20/12): pubblica e contiene la skill per fare i video del canale.
-# I video li fa blox-serie (render sul PC di Gio). La lista (data/lista.json, workflow "Lista video roblox")
-# pubblica solo i video che Gio decide (21/12: niente automatico, giro solo a mano). Skill: .claude/skills/video-in-questa-citta/SKILL.md
+# Story-Time (ex clipping), canale Story time: qui si pubblica soltanto. I video li fa Motore-3D sul PC di Gio.
 
 canale:
   lingua: "it"
