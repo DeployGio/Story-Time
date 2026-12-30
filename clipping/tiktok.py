@@ -149,9 +149,15 @@ def con_copertina(video: Path, cover: Path | None, out: Path) -> int | None:
         return None
 
 
+def etichetta_ia() -> str:
+    """Etichetta "generato con IA" di TikTok (Gio 30/12): serve quando voce o immagini fatte con l'IA sembrano vere.
+    Le nostre voci lo sembrano, quindi e' accesa; config.yaml `tiktok_etichetta_ia: false` la spegne."""
+    return "metadata: {tiktok: {isAiGenerated: %s}}, " % ("true" if load_config().get("tiktok_etichetta_ia", True) else "false")
+
+
 def pubblica(canale: str, asset: str, testo: str, quando: str | None = None, copertina_ms: int = 1500) -> str:
     modo = f"mode: customScheduled, dueAt: {json.dumps(quando)}" if quando else "mode: shareNow"
-    m = ("mutation { createPost(input: {text: %s, channelId: %s, schedulingType: automatic, %s, "
+    m = ("mutation { createPost(input: {text: %s, channelId: %s, schedulingType: automatic, %s, " + etichetta_ia() +
          "assets: [{video: {id: %s, metadata: {thumbnailOffset: %d}}}]}) { ... on PostActionSuccess { post { id } } "
          "... on MutationError { message } } }") % (json.dumps(testo), json.dumps(canale), modo, json.dumps(asset),
                                                   int(copertina_ms))
