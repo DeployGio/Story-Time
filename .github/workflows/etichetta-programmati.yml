@@ -4,6 +4,7 @@ on:
     paths: [".github/workflows/etichetta-programmati.yml"]
 permissions:
   contents: read
+# giro 2
 jobs:
   e:
     runs-on: ubuntu-latest

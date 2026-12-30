@@ -5,7 +5,7 @@ import sys
 from . import tiktok
 from .tiktok import _gql
 
-CAMPI = "id text status dueAt channelService assets { __typename } metadata { __typename ... on TikTokPostMetadata { isAiGenerated } }"
+CAMPI = "id text status dueAt channelService assets { __typename } metadata { __typename ... on TiktokPostMetadata { isAiGenerated } }"
 
 
 def leggi(pid):
