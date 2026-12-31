@@ -1,6 +1,4 @@
-# CLIPPING = canale Story time (Gio 20/12): pubblica e contiene la skill per fare i video del canale.
-# I video li fa blox-serie (render sul PC di Gio). La lista (data/lista.json, workflow "Lista video roblox")
-# pubblica solo i video che Gio decide (21/12: niente automatico, giro solo a mano). Skill: .claude/skills/video-in-questa-citta/SKILL.md
+# Story-Time (ex clipping), canale Story time: qui si pubblica soltanto. I video li fa Motore-3D sul PC di Gio.
 
 canale:
   lingua: "it"
@@ -15,3 +13,5 @@ video:
 
 # TikTok via Buffer (Gio 20/12): nome del canale TikTok come appare su Buffer. Vuoto = TikTok spento.
 tiktok_buffer_canale: "blocsstory.tv62"   # id Buffer 6b284ac201be4a856c8f04f7
+# Etichetta "generato con IA" su TikTok (Gio 30/12): obbligatoria se voce o immagini fatte con l'IA sembrano vere (le nostre voci si').
+tiktok_etichetta_ia: true
